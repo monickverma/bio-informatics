@@ -1,0 +1,18 @@
+# Large raw data files - download separately (see README)
+data/raw/
+data/processed/
+
+# Results - generated at runtime
+results/
+
+# MATLAB auto-generated files
+*.asv
+*.mex*
+*.mlapp
+*.mat
+*.fig
+slprj/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -59,6 +59,13 @@ end
 
 % STEP 7 : VISUALIZATION
 fprintf('STEP 7: Creating visualizations...\n');
+
+% Ensure output directories exist
+if ~exist('results/graphs', 'dir'),   mkdir('results/graphs');   end
+if ~exist('results/models', 'dir'),   mkdir('results/models');   end
+if ~exist('results/reports', 'dir'),  mkdir('results/reports');  end
+if ~exist('data/processed', 'dir'),   mkdir('data/processed');   end
+
 fig1 = visualize_network(G, results.degree, 20, 'results/graphs/network_visualization.png');
 fig2 = plot_heatmap(gene_clean, labels, 'results/graphs/gene_heatmap.png');
 
